@@ -36,62 +36,113 @@
         <div class="services-carousel owl-carousel owl-theme">
             <div class="services-item">
                 <span></span>
-                <i class="icon-services-item icon-big-data-3"></i>
-                <div class="content-box">
-                    <h4>Workplace Technology</h4>
-                    <p>The workplace of the future empowering your people.</p>
-                    <ul class="core-services">
-                        <li>Smart Office</li>
-                        <li>Digital User Experience</li>
-                        <li>Network, WiFi & IoT</li>
-                        <li>Audio-Visual Solutions</li>
-                    </ul>
-                    <a class="more" href="#">Learn More</a>
-                </div>
-            </div>
-            <div class="services-item">
-                <span></span>
-                <i class="icon-services-item icon-big-data"></i>
-                <div class="content-box">
-                    <h4>Data Center Solutions</h4>
-                    <p>Leverage design and build infrastructure experts.</p>
-                    <ul class="core-services">
-                        <li>Expansion & Consolidations</li>
-                        <li>Design & Build</li>
-                        <li>Revit Design Services</li>
-                        <li>Hot/Cold Aisle Containment</li>
-                    </ul>
-                    <a class="more" href="#">Learn More</a>
-                </div>
-            </div>
-            <div class="services-item">
-                <span></span>
                 <i class="icon-services-item icon-computing"></i>
                 <div class="content-box">
-                    <h4>Migrations & Cloud</h4>
-                    <p>We take you from complexity to confidence</p>
+                    <h4>Web, Mobile and Custom Applications</h4>
+                    <p>Designing and building modern web, mobile and bespoke applications tailored to your business needs.</p>
                     <ul class="core-services">
-                        <li>Asset Inventory & Validation</li>
-                        <li>Project Management</li>
-                        <li>Application Assessment</li>
-                        <li>Consolidation Strategy</li>
+                        <li>Web App Development (Laravel, CI4, React)</li>
+                        <li>Native & Cross-platform Mobile Apps</li>
+                        <li>Custom Integrations & APIs</li>
+                        <li>UX/UI and Product Design</li>
                     </ul>
-                    <a class="more" href="#">Learn More</a>
+                    <a class="more" href="/services/web-mobile-custom-applications">Learn More</a>
                 </div>
             </div>
+
+            <div class="services-item">
+                <span></span>
+                <i class="icon-services-item icon-cloud"></i>
+                <div class="content-box">
+                    <h4>Cloud, Hosting and DevOps</h4>
+                    <p>Secure, scalable cloud and hosting solutions with automated DevOps practices for reliability.</p>
+                    <ul class="core-services">
+                        <li>Cloud Migration & Architecture</li>
+                        <li>Managed Hosting & Backup</li>
+                        <li>CI/CD Pipelines & Automation</li>
+                        <li>Monitoring & SRE Services</li>
+                    </ul>
+                    <a class="more" href="/services/cloud-hosting-devops">Learn More</a>
+                </div>
+            </div>
+
             <div class="services-item">
                 <span></span>
                 <i class="icon-services-item icon-processing"></i>
                 <div class="content-box">
-                    <h4>Managed Services</h4>
-                    <p>Innovative, fully-managed IT and cyber advisory solutions</p>
+                    <h4>Software Systems and SaaS Platforms</h4>
+                    <p>Enterprise software and SaaS platforms built for performance, multi-tenancy and scale.</p>
                     <ul class="core-services">
-                        <li>Managed Platform</li>
-                        <li>Private and Public Iaas</li>
-                        <li>Service Desk & NOC</li>
-                        <li>Cybersecurity</li>
+                        <li>SaaS Architecture & Multi-tenant Design</li>
+                        <li>Platform Engineering & APIs</li>
+                        <li>Billing, Subscriptions & Analytics</li>
+                        <li>Compliance & Data Protection</li>
                     </ul>
-                    <a class="more" href="#">Learn More</a>
+                    <a class="more" href="/services/software-systems-saas-platforms">Learn More</a>
+                </div>
+            </div>
+
+            <div class="services-item">
+                <span></span>
+                <i class="icon-services-item icon-network-1"></i>
+                <div class="content-box">
+                    <h4>ICT Infrastructure and Networking</h4>
+                    <p>Design, deploy and maintain resilient ICT infrastructure for offices and data centers.</p>
+                    <ul class="core-services">
+                        <li>Network Design & Implementation</li>
+                        <li>Wi-Fi, Switching & Routing</li>
+                        <li>Data Center Cabling & Rack Build</li>
+                        <li>Infrastructure Audits & Optimization</li>
+                    </ul>
+                    <a class="more" href="/services/ict-infrastructure-networking">Learn More</a>
+                </div>
+            </div>
+
+            <div class="services-item">
+                <span></span>
+                <i class="icon-services-item icon-security"></i>
+                <div class="content-box">
+                    <h4>CCTV and Smart Security Systems</h4>
+                    <p>Advanced video surveillance and smart security solutions to protect people and assets.</p>
+                    <ul class="core-services">
+                        <li>IP CCTV & Analytics</li>
+                        <li>Access Control & Intrusion</li>
+                        <li>Integrated Alarm & Monitoring</li>
+                        <li>Maintenance & Remote Monitoring</li>
+                    </ul>
+                    <a class="more" href="/services/cctv-smart-security">Learn More</a>
+                </div>
+            </div>
+
+            <div class="services-item">
+                <span></span>
+                <i class="icon-services-item icon-logistics"></i>
+                <div class="content-box">
+                    <h4>Technology Procurement and Supply</h4>
+                    <p>Trusted sourcing and procurement of IT equipment, licenses and enterprise solutions.</p>
+                    <ul class="core-services">
+                        <li>Procurement Advisory</li>
+                        <li>Vendor Management</li>
+                        <li>Hardware & Software Supply</li>
+                        <li>Warranty & After-sales Support</li>
+                    </ul>
+                    <a class="more" href="/services/technology-procurement-and-supply">Learn More</a>
+                </div>
+            </div>
+
+            <div class="services-item">
+                <span></span>
+                <i class="icon-services-item icon-training"></i>
+                <div class="content-box">
+                    <h4>Training and Managed Support</h4>
+                    <p>Ongoing managed IT support and practical training to empower your teams.</p>
+                    <ul class="core-services">
+                        <li>Managed Support & Helpdesk</li>
+                        <li>Technical & Leadership Training</li>
+                        <li>On-site & Remote Support</li>
+                        <li>Service Level Agreements (SLAs)</li>
+                    </ul>
+                    <a class="more" href="/services/training-and-managed-support">Learn More</a>
                 </div>
             </div>
         </div>

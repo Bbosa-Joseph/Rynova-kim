@@ -65,7 +65,7 @@
 
 /* :: Body */
 body {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-size: 14px;
     line-height: 25px;
     color: #091D3E;
@@ -104,7 +104,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
     margin: 0;
     padding: 0;
     font-weight: 400;
@@ -113,7 +113,7 @@ p {
     color: #9B9B9B;
     font-size: 14px;
     font-weight: 400;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     line-height: 25px;
 }
 
@@ -183,7 +183,7 @@ p {
     font-weight: 700;
     display: inline-block;
     margin-bottom: 22px;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     color: #120399;
     text-transform: capitalize;
     position: relative;
@@ -227,7 +227,7 @@ p {
     letter-spacing: 1px;
     border-radius: 3px;
     overflow: hidden;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     -webkit-transition: all 0.4s ease-in-out;
     -o-transition: all 0.4s ease-in-out;
     transition: all 0.4s ease-in-out;
@@ -663,7 +663,7 @@ p {
     font-weight: 500;
     line-height: 1.2;
     display: block;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
     color: #FFF;
 }
 .nav-bar.active .nav-bar-tools li .nav-bar-contact .content-box a{
@@ -1301,13 +1301,13 @@ p {
     line-height: 1;
     margin-bottom: 10px;
     color: #FFF;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 .about-us .about-img-box .about-project h5{
     font-size: 14px;
     font-weight: 500;
     line-height: 1.1;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     text-transform: capitalize;
 }
 .about-us .about-text-box .sec-title{
@@ -1369,7 +1369,7 @@ p {
     font-weight: 500;
     color: #091D3E;
     text-transform: capitalize;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     padding-left: 35px;
 }
 
@@ -1748,7 +1748,7 @@ p {
     margin-bottom: 50px;
     text-transform: capitalize;
     color: #091D3E;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
 }
 .pricing-item.active .item-top h4{
     color: #0b027c;
@@ -2133,7 +2133,7 @@ p {
     font-size: 15px;
     font-weight: 700;
     letter-spacing: .5px;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Inter', sans-serif;
     text-transform: capitalize;
     line-height: 1.6;
 }
@@ -2212,7 +2212,7 @@ p {
     line-height: 0.9;
     margin-bottom: 10px;
     color: #091D3E;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 .statistic-item .counter-name{
     color: #091D3E;
@@ -2338,7 +2338,7 @@ p {
 .testimonial-carousel .testimonial-carousel-item .content-text-box,
 .testimonial-carousel-2 .testimonial-carousel-item .content-text-box{
     position: relative;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-size: 34px;
     line-height: 1.4;
     font-weight: 400;
@@ -2392,7 +2392,7 @@ p {
     border-top-right-radius: 5px;
     border-top-left-radius: 5px;
     font-size: 20px;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-weight: 500;
     text-align: center;
     letter-spacing: 0.3px;
@@ -3370,7 +3370,7 @@ p {
     letter-spacing: 0.5px;
     color: #091D3E;
     display: inline-block;
-    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 .skills .skill-box .skill-top .number{
     float: right;
